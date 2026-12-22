@@ -1,5 +1,5 @@
 // Cada navegador tem seu próprio /files/ (IndexedDB): arquivos e saves são por jogador.
-const DIR = '/files/brasfoot', MARK = DIR + '/instalado-v2.txt';
+const DIR = '/files/brasfoot', MARK = DIR + '/instalado-v3.txt';
 const BASE = location.pathname.replace(/[^/]*$/, '');
 const CP = ['brasfoot', 'kryo-4.0.2', 'minlog-1.3.0', 'objenesis-2.1', 'reflectasm-1.10.1-shaded']
   .map(n => `/app${BASE}game/${n}.jar`).join(':');
