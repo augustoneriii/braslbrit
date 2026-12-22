@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brasfoot no navegador</title>
+<style>
+body{margin:0;background:#12301f;color:#fff;font:15px system-ui,sans-serif;height:100vh;overflow:auto;display:flex;flex-direction:column}
+header{display:flex;gap:12px;align-items:center;padding:8px 14px;background:#0b2015}
+#status{flex:1}#game{flex:1 0 740px;min-width:1024px}
+button{font:inherit;padding:5px 12px;border:1px solid #5b8f70;border-radius:6px;background:#1d4a30;color:#fff;cursor:pointer}
+button:hover{background:#286340}dialog{max-width:420px;border:1px solid #5b8f70;border-radius:10px;background:#0b2015;color:#fff}
+dialog::backdrop{background:#000a}h2{margin-top:0;font-size:18px}
+</style>
+<script src="https://cjrtnc.leaningtech.com/5.1/loader.js"></script></head>
+<body><header><strong>Brasfoot</strong><span id="status" role="status">Carregando…</span>
+<button id="baixar">Baixar saves</button><button id="restaurar">Restaurar saves</button>
+<input id="arquivo" type="file" accept=".json,application/json" hidden></header>
+<dialog id="confirmar"><h2>Restaurar saves?</h2><p id="detalhe"></p><button id="sim">Restaurar</button> <button id="nao">Cancelar</button></dialog>
+<div id="game"></div><script src="saves.js"></script><script src="app.js"></script></body></html>
